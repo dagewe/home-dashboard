@@ -1,0 +1,21 @@
+{
+  "name": "home-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A private, self-hosted home application dashboard.",
+  "engines": { "node": ">=24.14.0 <25" },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node --watch server/index.mjs",
+    "start:local": "node scripts/start-local.mjs",
+    "owner": "node server/owner.mjs",
+    "cameras:install": "node scripts/install-mediamtx.mjs",
+    "hls:install": "node scripts/install-hls.mjs",
+    "cameras:setup": "node server/setup-cameras.mjs",
+    "backup": "node server/backup.mjs",
+    "preview:build": "node scripts/preview.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

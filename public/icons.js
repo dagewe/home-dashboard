@@ -1,0 +1,48 @@
+const paths = {
+  home: '<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',
+  grid: '<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
+  camera: '<rect x="3" y="7" width="18" height="14" rx="3"/><path d="m7 7 2-4h6l2 4"/><circle cx="12" cy="14" r="4"/>',
+  video: '<rect x="3" y="5" width="14" height="14" rx="3"/><path d="m17 10 5-3v10l-5-3z"/>',
+  play: '<path d="m9 5 11 7-11 7z"/>',
+  stop: '<rect x="6" y="6" width="12" height="12" rx="2"/>',
+  server: '<rect x="4" y="3" width="16" height="7" rx="2"/><rect x="4" y="14" width="16" height="7" rx="2"/><path d="M8 6h.01M8 17h.01M12 6h5M12 17h5"/>',
+  storage: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/>',
+  app: '<rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12h8M12 8v8"/>',
+  settings: '<path d="m9 3-1 3-3 1-2 3 2 2-1 4 3 2 3-1 2 4h3l1-3 3-1 2-3-2-2 1-4-3-2-3 1-2-4z"/><circle cx="12" cy="12" r="3"/>',
+  search: '<circle cx="10.8" cy="10.8" r="7"/><path d="m16 16 5 5"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  close: '<path d="m6 6 12 12M6 18 18 6"/>',
+  check: '<path d="m5 12 4 4L19 6"/>',
+  chevron: '<path d="m8 10 4 4 4-4"/>',
+  star: '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/>',
+  logout: '<path d="M9 4H4v16h5M13 8l4 4-4 4M8 12h13"/>',
+  lock: '<rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>',
+  shield: '<path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/><path d="m8 12 3 3 5-6"/>',
+  refresh: '<path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 7a7 7 0 0 1 12-1l2 3M4 15l2 3a7 7 0 0 0 12-1"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  network: '<circle cx="12" cy="5" r="2"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/><path d="M12 7v5H5v4M12 12h7v4"/>',
+  music: '<path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="3"/><ellipse cx="18" cy="16" rx="3" ry="3"/>',
+  code: '<path d="m7 6-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/>',
+  edit: '<path d="m15 4 5 5-11 11H4v-5zM13 6l5 5"/>',
+  trash: '<path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7"/>',
+  download: '<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',
+  upload: '<path d="M12 16V4m-5 5 5-5 5 5M4 16v5h16v-5"/>',
+  up: '<path d="m6 14 6-6 6 6"/>',
+  down: '<path d="m6 10 6 6 6-6"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 1v2M12 21v2M1 12h2M21 12h2M4 4l1.5 1.5M18.5 18.5 20 20M4 20l1.5-1.5M18.5 5.5 20 4"/>',
+  expand: '<path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"/>',
+  menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+  eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',
+  eyeOff: '<path d="M10.6 5.1A10.8 10.8 0 0 1 12 5c6.4 0 10 7 10 7a18 18 0 0 1-3.2 4.2M6.5 6.6C3.8 8.4 2 12 2 12s3.6 7 10 7c1.9 0 3.6-.5 5-1.4M3 3l18 18"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
+  key: '<circle cx="8" cy="15" r="4"/><path d="m10.9 12.1 9.1-9.1M17 6l3 3M14 9l2 2"/>',
+  fingerprint: '<path d="M7.5 7.5a6.5 6.5 0 0 1 9 0M5 11a7 7 0 0 1 14 0v2M9 12a3 3 0 0 1 6 0v4c0 2-.7 3.5-2 5M12 12v5c0 1.6-.5 3.1-1.5 4.4M6 15c0 2.2-.7 4-2 5.5"/>',
+  laptop: '<rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/>',
+  alert: '<path d="m10.3 3.9-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3.1l-8-14a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>',
+};
+export function icon(name, className = '') {
+  if (name === 'jellyfin') return `<svg viewBox="0 0 32 32" class="icon ${className}" aria-hidden="true"><path d="M15.2 3.8a1 1 0 0 1 1.6 0L29 25.9a1 1 0 0 1-.9 1.5H3.9a1 1 0 0 1-.9-1.5z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m16 13 6 10H10z" fill="currentColor" stroke="none"/></svg>`;
+  return `<svg class="icon ${className}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.app}</svg>`;
+}
+export const cameraArt = `<svg viewBox="0 0 280 200" class="device-art" aria-hidden="true"><defs><linearGradient id="camera-body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f5ef"/><stop offset="1" stop-color="#a3b3a4"/></linearGradient><radialGradient id="camera-lens"><stop stop-color="#44625c"/><stop offset=".4" stop-color="#1c3533"/><stop offset="1" stop-color="#0f2020"/></radialGradient></defs><ellipse cx="143" cy="173" rx="68" ry="10" fill="#143f29" opacity=".15"/><path d="M133 128v35h22v-35" fill="#bec9bd"/><ellipse cx="144" cy="166" rx="39" ry="7" fill="#d9e4d8"/><rect x="85" y="39" width="119" height="101" rx="35" fill="url(#camera-body)"/><rect x="98" y="50" width="93" height="75" rx="29" fill="#293b34"/><circle cx="145" cy="87" r="28" fill="#101e1c"/><circle cx="145" cy="87" r="20" fill="url(#camera-lens)"/><circle cx="139" cy="80" r="6" fill="#b9e6d2" opacity=".55"/><circle cx="177" cy="65" r="3" fill="#86d3a0"/><path d="M102 48c9-9 63-12 79 2" fill="none" stroke="white" opacity=".4" stroke-width="2"/></svg>`;
+export const serverArt = `<svg viewBox="0 0 280 200" class="device-art" aria-hidden="true"><defs><linearGradient id="server-body"><stop stop-color="#35413e"/><stop offset="1" stop-color="#17231e"/></linearGradient></defs><ellipse cx="145" cy="174" rx="57" ry="9" fill="#663d28" opacity=".15"/><path d="m108 34 64-8 18 17v114l-18 14-64-10z" fill="#535f57"/><path d="m108 34 64 5v132l-64-10z" fill="url(#server-body)"/><path d="m172 39 18 4v114l-18 14z" fill="#88918a"/><rect x="119" y="50" width="41" height="7" rx="2" fill="#101c17"/><rect x="119" y="65" width="41" height="7" rx="2" fill="#101c17"/><rect x="119" y="80" width="41" height="7" rx="2" fill="#101c17"/><circle cx="125" cy="53" r="1.6" fill="#97c8a6"/><circle cx="125" cy="68" r="1.6" fill="#97c8a6"/><circle cx="125" cy="83" r="1.6" fill="#97c8a6"/><circle cx="139" cy="139" r="6" fill="none" stroke="#9cae9e" stroke-width="2"/><path d="M139 130v8" stroke="#9cae9e" stroke-width="2"/><path d="m113 37 54 4" stroke="#7f9284" opacity=".5"/></svg>`;

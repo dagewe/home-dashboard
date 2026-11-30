@@ -1,0 +1,34 @@
+# Template only. Verify the configuration against the version you install.
+# Store the actual file outside version control with restricted permissions.
+logLevel: warn
+api: false
+metrics: false
+pprof: false
+playback: false
+rtsp: false
+rtmp: false
+webrtc: false
+srt: false
+moq: false
+hls: true
+# Use 0.0.0.0:8888 ONLY on an unpublished container network.
+# For a native gateway on the same host, keep loopback:
+hlsAddress: 127.0.0.1:8888
+hlsAllowOrigins: ["http://127.0.0.1:4173"]
+hlsVariant: fmp4
+hlsAlwaysRemux: false
+authMethod: internal
+authInternalUsers:
+  - user: dashboard
+    pass: REPLACE_IN_PROTECTED_CONFIG_WITH_A_RANDOM_PASSWORD
+    ips: [127.0.0.1]
+    permissions:
+      - action: read
+        path: front_door
+pathDefaults:
+  sourceOnDemand: true
+  record: false
+paths:
+  front_door:
+    # Replace ONLY in the protected local configuration, not this template:
+    source: rtsp://CAMERA_HOST/VERIFIED_STREAM_PATH

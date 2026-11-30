@@ -1,0 +1,13 @@
+node_modules/
+runtime/
+data/
+secrets/
+reference/
+backups/
+artifacts/
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite*
+.DS_Store
